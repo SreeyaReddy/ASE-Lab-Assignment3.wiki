@@ -8,3 +8,28 @@ The main aim of this tutorial is to allow user to access application with Social
 
 **Mash Up:** Spotify API , Alchemy API
 
+### Web Application Pages:
+
+**Login Page:**
+
+This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like GooglePlus and Facebook.
+
+**Oauth Social Logins**
+
+In the Login Page on clicking Google Plus button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
+
+In the Login Page on clicking Facebook button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
+
+**Mashup Application:**
+
+    Once the user is logged in successfully he will be redirected to home page.
+
+
+**Barcode Scanner Page:**
+
+Barcode scanner functionality has been developed by using inlite api. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type etc 
+
+
+
+
+
