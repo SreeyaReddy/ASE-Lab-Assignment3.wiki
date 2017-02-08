@@ -20,14 +20,14 @@ In the Login Page on clicking Google Plus button, the google login page will pop
 
 In the Login Page on clicking Facebook button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
 
-**Mashup Application:**
+**Mashup Application:(Home Page)**
 
 Once the user is logged in successfully he will be redirected to home page.
 
     
 **Barcode Scanner Page:**
 
-Barcode scanner functionality has been developed by using inlite api. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type etc 
+Barcode scanner functionality has been developed by using **Inlite API**. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type,rotation etc 
 
 
 
