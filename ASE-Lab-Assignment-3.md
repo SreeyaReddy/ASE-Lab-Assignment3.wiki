@@ -22,9 +22,9 @@ In the Login Page on clicking Facebook button, the google login page will pop-up
 
 **Mashup Application:**
 
-    Once the user is logged in successfully he will be redirected to home page.
+Once the user is logged in successfully he will be redirected to home page.
 
-
+    
 **Barcode Scanner Page:**
 
 Barcode scanner functionality has been developed by using inlite api. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type etc 
