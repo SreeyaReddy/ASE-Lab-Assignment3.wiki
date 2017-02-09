@@ -14,6 +14,10 @@ The main aim of this tutorial is to allow user to access application with Social
 
 This is the Login page of the Web Application. This login page two ways of signing in one is if to provide credentials and login and the other is to login using social media accounts like GooglePlus and Facebook.
 
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/login1.PNG)
+
+
 **Oauth Social Logins**
 
 In the Login Page on clicking Google Plus button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
