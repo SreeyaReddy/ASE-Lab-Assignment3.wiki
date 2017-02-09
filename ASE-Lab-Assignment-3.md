@@ -52,7 +52,13 @@ Face Detection functionality has been developed by using Face ++ api which takes
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/fd2.PNG)
 
 
+**Text to Speech Conversion Page:**
 
+Text to Speech conversion functionality is developed by using Alchemy api which takes text as input and converts it into audio. This audio can be played multiple times and also have an option to pause and play it again.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/ts1.PNG)
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/ts2.PNG)
 
 
 
