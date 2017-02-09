@@ -40,6 +40,9 @@ Barcode scanner functionality has been developed by using **Inlite API**. Which 
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/bs1.PNG)
 
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/bs2.PNG)
+
+
 
 
 
