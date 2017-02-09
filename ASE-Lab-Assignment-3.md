@@ -22,7 +22,11 @@ This is the Login page of the Web Application. This login page two ways of signi
 
 In the Login Page on clicking Google Plus button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
 
-In the Login Page on clicking Facebook button, the google login page will pop-up to the user where he has to enter email id and password for successful login.
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/login3.PNG)
+
+In the Login Page on clicking Facebook button, the facebook login page will pop-up to the user where he has to enter email id and password for successful login.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/login2.PNG)
 
 **Mashup Application:(Home Page)**
 
