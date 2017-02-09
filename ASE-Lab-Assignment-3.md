@@ -49,6 +49,8 @@ Face Detection functionality has been developed by using Face ++ api which takes
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/fd1.PNG)
 
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/fd2.PNG)
+
 
 
 
