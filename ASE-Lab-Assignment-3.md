@@ -38,6 +38,8 @@ Once the user is logged in successfully he will be redirected to home page.
 
 Barcode scanner functionality has been developed by using **Inlite API**. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type,rotation etc 
 
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/bs1.PNG)
+
 
 
 
