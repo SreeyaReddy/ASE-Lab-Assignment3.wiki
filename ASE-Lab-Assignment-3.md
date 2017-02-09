@@ -28,6 +28,10 @@ In the Login Page on clicking Facebook button, the facebook login page will pop-
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/login2.PNG)
 
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/login4.PNG)
+
+
 **Mashup Application:(Home Page)**
 
 Once the user is logged in successfully he will be redirected to home page.
