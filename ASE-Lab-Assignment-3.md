@@ -6,7 +6,7 @@ The main aim of this tutorial is to allow user to access application with Social
 
 **Social Login:** Oauth,Google API,Facebook API
 
-**Mash Up:** Spotify API , Alchemy API
+**Mash Up:** Barcode API ,Face Detection API, Alchemy API
 
 ### Web Application Pages:
 
@@ -32,7 +32,8 @@ In the Login Page on clicking Facebook button, the facebook login page will pop-
 
 Once the user is logged in successfully he will be redirected to home page.
 
-    
+   ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/welcome.PNG) 
+
 **Barcode Scanner Page:**
 
 Barcode scanner functionality has been developed by using **Inlite API**. Which accepts url of the image having barcode as input and displays the image and data related to the barcode like data, text, type,rotation etc 
