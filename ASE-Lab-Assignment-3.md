@@ -43,6 +43,12 @@ Barcode scanner functionality has been developed by using **Inlite API**. Which 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/bs2.PNG)
 
 
+**Face Detection Page:**
+
+Face Detection functionality has been developed by using Face ++ api which takes url of the image as input and detects the number of persons in the image and also gives the information of all the persons present in the image like gender, Age, Race, Smiling value.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment3/master/Documentation/fd1.PNG)
+
 
 
 
